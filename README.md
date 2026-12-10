@@ -31,6 +31,7 @@ Self-Hosted payment processors run on your server and provide you with a full co
 
 ## Hosted Bitcoin Payment Processors
 
+- [OxPay (OxWallet)](https://oxwallet.app/oxpay) - Hybrid Non-Custodial Direct Wallet & Custodial crypto payment gateway (BTC, USDT, USDC, TON, SOL) with 0.5% flat fee, no KYC, REST API, and [25 open-source CMS plugins](https://github.com/Oxchanger/oxpay-plugins).
 Hosted payment processors run on someone else's server. This simplifies the initial setup process, but reduces the amount of control you have over the payment process.
 
 ### Non-Custodial
