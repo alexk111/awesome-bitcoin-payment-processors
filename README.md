@@ -45,6 +45,7 @@ These processors use your wallets for receiving payments.
 | [Zaprite](https://zaprite.com/) | $25 per month | Yes | Yes | No | No |
 | [Paymento](https://paymento.io/) | 0.5% | No | Yes | No | No |
 | [Flash](https://paywithflash.com/) | 1.5% | Yes | Yes | No | No |
+| [Receivify](https://receivify.io/) | 1% (down to 0.1% at volume) | No | Yes | No | No (email + payout address) |
 
 ### Custodial
 
